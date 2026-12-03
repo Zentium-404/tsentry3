@@ -3,8 +3,7 @@ const T=t=>v=>({t,v}),E=T(0),N=T(1),S=T(2),B=T(3),Z={t:4}
 const[V,K,R,U,D,Q,C]=["#VALUE!","#N/A","#REF!","#NUM!","#DIV/0!","#NAME?","#CIRC!"].map(E),SZ=86400000,POS=61,MA=2958465,EP=-2209161600000
 const IN=process.env.MAKEFUN_INPUT_DIR||"/input",OUT=process.env.MAKEFUN_OUTPUT_DIR||"/output"
 const P={">":1,"<":1,">=":1,"<=":1,"<>":1,"=":1,"&":2,"+":3,"-":3,"*":4,"/":4,"^":5}
-const th=v=>{if(!v.t)throw v;return v},n1=x=>th(cv(x,1)),n2=x=>th(cv(x,2)),n3=x=>th(cv(x,3))
-const q=s=>{let n=0;for(let c of s)n=n*26+c.charCodeAt()-64;return n}
+const th=v=>{if(!v.t)throw v;return v},n1=x=>th(cv(x,1)),n2=x=>th(cv(x,2)),n3=x=>th(cv(x,3)),q=s=>{let n=0;for(let c of s)n=n*26+c.charCodeAt()-64;return n}
 const ref=s=>{let m=/^([A-Z]+)(\d+)$/.exec(s);return m?{c:q(m[1]),r:+m[2]}:0}
 const cn=(c,r)=>{let s="";for(;c>0;c=(c-1)/26|0)s=String.fromCharCode(65+(c-1)%26)+s;return s+r}
 const bd=(a,b)=>({mc:mn(a.c,b.c),xc:mx(a.c,b.c),mr:mn(a.r,b.r),xr:mx(a.r,b.r)})
